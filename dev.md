@@ -4,15 +4,25 @@
 - ツール > スクリプトエディタ > プロジェクトの設定　からスクリプトIDをコピーする
 - /research_management/.clasp.jsonをテキストエディタで開く
 - スクリプトIDを書き換えて保存する
-## ソースとスプレッドシート連携設定
+## ソースの修正
+### ログイン
 下記コマンドをうつとGoogleの認証画面が出るので認証を行う。うまくいかなければ"Authorize clasp by visiting this url"のURLをブラウザにコピペして再度試す。
 ```
 node_modules/.bin/clasp login
 ```
+### GASへのソース反映
+※既にマニフェストファイルが存在する場合はoverwriteする。  
+```
 node_modules/.bin/clasp push
 ```
-既にマニフェストファイルが存在する場合はoverwriteする。
-
+### 修正開始
+```
+yarn start
+```
+### 修正終了
+ctrl+cで止める。
+##本番への反映
+/research_management/.clasp.jsonを削除してyarn startする。
 # ローカル開発環境設定（この通りでうまく行くかは…）
 ## 事前作業
 - Xcode, コマンドラインツールをインストール
@@ -46,5 +56,9 @@ yarn install
 yarn upgrade
 ```
 ## 参考　　
-nodenv/nodenv： Manage multiple NodeJS versions.  
-https://github.com/nodenv/nodenv
+- インストール端末    
+![スクリーンショット 2021-07-27 15 58 08](https://user-images.githubusercontent.com/24307469/127115695-0036e16c-b23a-4589-beb1-ae2bd4ec23f2.png)   
+- nodenv/nodenv： Manage multiple NodeJS versions     
+https://github.com/nodenv/nodenv  
+- npmとyarnのコマンド早見表 - Qiita  
+https://qiita.com/rubytomato@github/items/1696530bb9fd59aa28d8. 
