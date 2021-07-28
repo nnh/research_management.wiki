@@ -5,7 +5,8 @@
 - /research_management/.clasp.jsonをテキストエディタで開き、スクリプトIDを書き換えて保存する。
 ## ソースの修正
 ### ログイン
-ターミナルで下記コマンドをうつとGoogleの認証画面が出るので認証を行う。うまくいかなければ"Authorize clasp by visiting this url"のURLをブラウザにコピペして再度試す。
+ターミナルでresearch_managementのディレクトリまで移動してから下記コマンドをうつとGoogleの認証画面が出るので認証を行う。  
+うまくいかなければ"Authorize clasp by visiting this url"のURLをブラウザにコピペして再度試す。  
 ```
 node_modules/.bin/clasp login
 ```
@@ -15,7 +16,7 @@ node_modules/.bin/clasp login
 node_modules/.bin/clasp push
 ```
 ### 修正開始
-ターミナルでresearch_managementのディレクトリまで移動してから下記コマンドをうつ
+下記コマンドをうつ
 ```
 yarn start
 ```
