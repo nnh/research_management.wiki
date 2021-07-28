@@ -26,7 +26,8 @@ srcフォルダの中のtsファイルをテキストエディタで開いて修
 ### 修正終了
 ctrl+cで止める。  
 ## 本番への反映
-/research_management/.clasp.jsonを削除してyarn startする。
+/research_management/.clasp.jsonを削除してyarn startする。  
+問題がなければcommitしてGitHubにあげる。  
 # ローカル開発環境設定（この通りでうまく行くかは…）
 ## 事前作業
 - Xcode, コマンドラインツールをインストール、更新
