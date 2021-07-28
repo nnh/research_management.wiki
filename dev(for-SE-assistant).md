@@ -41,7 +41,7 @@ brew upgrade
 brew install nodenv
 ```
 ## .zshrcにinit設定
-※.zshrcはホームディレクトリにあると思います
+※.zshrcはホームディレクトリにあると思います。これはターミナルからじゃなくテキストファイルで開いてコピペして保存で。  
 ```
 eval "$(nodenv init -)"
 ```
