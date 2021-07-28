@@ -1,12 +1,11 @@
 # 作業手順
 ## テスト用ファイルの作成
-- 研究管理システムをマイドライブにコピーする
-- ツール > スクリプトエディタ > プロジェクトの設定　からスクリプトIDをコピーする
-- /research_management/.clasp.jsonをテキストエディタで開く
-- スクリプトIDを書き換えて保存する
+- Google Driveで、研究管理システムをマイドライブにコピーする。
+- コピーしたファイルを開き、ツール > スクリプトエディタ > プロジェクトの設定　からスクリプトIDをコピーする。
+- /research_management/.clasp.jsonをテキストエディタで開き、スクリプトIDを書き換えて保存する。
 ## ソースの修正
 ### ログイン
-下記コマンドをうつとGoogleの認証画面が出るので認証を行う。うまくいかなければ"Authorize clasp by visiting this url"のURLをブラウザにコピペして再度試す。
+ターミナルで下記コマンドをうつとGoogleの認証画面が出るので認証を行う。うまくいかなければ"Authorize clasp by visiting this url"のURLをブラウザにコピペして再度試す。
 ```
 node_modules/.bin/clasp login
 ```
@@ -16,10 +15,14 @@ node_modules/.bin/clasp login
 node_modules/.bin/clasp push
 ```
 ### 修正開始
-research_managementのディレクトリまで移動してから下記コマンドをうつ
+ターミナルでresearch_managementのディレクトリまで移動してから下記コマンドをうつ
 ```
 yarn start
 ```
+### 修正
+srcフォルダの中のtsファイルをテキストエディタで開いて修正する。  
+保存するとGASに自動でpushされるので、スクリプトエディタを開き直すなどして反映を確認する。  
+デバッグや実行は通常のGASと同様に行う。  
 ### 修正終了
 ctrl+cで止める。  
 ## 本番への反映
