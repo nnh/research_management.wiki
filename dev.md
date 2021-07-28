@@ -16,17 +16,18 @@ node_modules/.bin/clasp login
 node_modules/.bin/clasp push
 ```
 ### 修正開始
+research_managementのディレクトリまで移動してから下記コマンドをうつ
 ```
 yarn start
 ```
 ### 修正終了
-ctrl+cで止める。
-##本番への反映
+ctrl+cで止める。  
+## 本番への反映
 /research_management/.clasp.jsonを削除してyarn startする。
 # ローカル開発環境設定（この通りでうまく行くかは…）
 ## 事前作業
-- Xcode, コマンドラインツールをインストール
-- homebrewを更新
+- Xcode, コマンドラインツールをインストール、更新
+- homebrewをインストール、更新
 ```
 brew upgrade
 ```
